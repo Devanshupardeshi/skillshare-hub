@@ -1,5 +1,15 @@
 [
   {
+    "name": "build-rattle",
+    "description": "Use 11 chapters to help AI agents build and test complete Rattle applications from user requirements.",
+    "source": "Devanshupardeshi/understanding-rattle/skills/build-rattle",
+    "tags": [
+      "rattle",
+      "workflow",
+      "testing"
+    ]
+  },
+  {
     "name": "ai-avatar-video",
     "description": "Ai Avatar Video skill for AI agent workflows",
     "source": "inference-sh-9/skills/ai-avatar-video",
